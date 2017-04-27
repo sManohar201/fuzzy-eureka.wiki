@@ -48,7 +48,8 @@ On making a launcher for this wrapper, we had troubled running it with our PS3 e
 * For Egg hunter and counter, our initial idea was to do feature extraction for both Rabbit and Alvar tags, to determine their correct alignment with respect of robot. For that we created a image database for more than 2000, which was captured using a python script.
   - But later on seeing that the task was achieved by Alvar Tracker itself, we used this database to fine tune the color detection of the egg and their it helped as image train set to verify for accuracy of color threshold.
   - This was done by an python simulator, we proved to be a great help in setting color values for extraction, and also for increasing accuracy.
-  - Later on an image counter was developed over this processed image, which extracted particular color and update the array for it in the script; thereby making it easier to pop out a display window with total number of eggs detected.
+  - Later on an image counter was developed over this processed image, which extracted particular color and update the array for it in the script; thereby making it easier to pop out a display window with total number of eggs detected.  
+![Rabbit Basket](https://github.com/sManohar201/fuzzy-eureka/photos/wiki/calibration.png)
 
 * The last main task of the project was to implement State Machines. State Machines are the framework for sequential execution of tasks based on time.
   - It becomes some efficient and easy to implement such a complex series of task one by one. Here we use `smach` library for implementing State Machines.
