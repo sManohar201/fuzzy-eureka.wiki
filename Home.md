@@ -54,7 +54,8 @@ On making a launcher for this wrapper, we had troubled running it with our PS3 e
   - It becomes some efficient and easy to implement such a complex series of task one by one. Here we use `smach` library for implementing State Machines.
 
 ## Execution
-* Initially we started developing individual functionality with an aim to integrate them with State Machines in final stage. 
+* Initially we started developing individual functionality with an aim to integrate them with State Machines in final stage.   
+![Map](https://github.com/sManohar201/fuzzy-eureka/tree/master/photos/wik/room.jpg)  
 
 * We were able to achieve almost all the task individually, and created their launch file for loading it in State Machine framework as python script calling those launch file. 
   - Our basic script for PS3 controller activated exploration and navigation worked well with State Machines, but when we added `gmapping` and `mapserver` to it, then it started crashing down every time, because of bug generated everytime, execution sequence used to fail and State Machine use to stopped.
