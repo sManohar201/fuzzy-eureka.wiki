@@ -39,7 +39,7 @@ location(i.e. ALVAR marker number)
 On making a launcher for this wrapper, we had troubled running it with our PS3 eye.  
      ![Alvar Tags](https://github.com/sManohar201/fuzzy-eureka/photos/wiki/markers0to8.png)
   - It required us to calibrate camera, and so we generated calibration file using camera calibration's <i>cameracalibrator.py</i> simulator.  
-![Calibration](https://github.com/sManohar201/fuzzy-eureka/master/photos/wiki/mono_1.png)
+![Calibration](https://github.com/sManohar201/fuzzy-eureka/photos/wiki/mono_1.png)
   - Using it we generated <i>cal.yml</i> file which was then fed to `usb_cam`.
   - Once Alvar tracking started running well, we captured the Tag ID using a python script whenever it detects a tag.
   - Once ID was generated, we developed an Alvar Tracker, which followed the Tag in the visibility and set the robot straight infront of tag at pre-set distance.
