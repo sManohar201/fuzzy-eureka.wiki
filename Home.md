@@ -39,7 +39,7 @@ location(i.e. ALVAR marker number)
 On making a launcher for this wrapper, we had troubled running it with our PS3 eye.  
      ![Alvar Tags](https://github.com/sManohar201/fuzzy-eureka/photos/wiki/markers0to8.png)
   - It required us to calibrate camera, and so we generated calibration file using camera calibration's <i>cameracalibrator.py</i> simulator.  
-![Calibration](https://github.com/sManohar201/fuzzy-eureka/photos/wiki/mono_1.png)
+![Calibration](https://github.com/sManohar201/fuzzy-eureka/blob/master/photos/wiki/mono_1.png)
   - Using it we generated <i>cal.yml</i> file which was then fed to `usb_cam`.
   - Once Alvar tracking started running well, we captured the Tag ID using a python script whenever it detects a tag.
   - Once ID was generated, we developed an Alvar Tracker, which followed the Tag in the visibility and set the robot straight infront of tag at pre-set distance.
@@ -49,7 +49,7 @@ On making a launcher for this wrapper, we had troubled running it with our PS3 e
   - But later on seeing that the task was achieved by Alvar Tracker itself, we used this database to fine tune the color detection of the egg and their it helped as image train set to verify for accuracy of color threshold.
   - This was done by an python simulator, we proved to be a great help in setting color values for extraction, and also for increasing accuracy.
   - Later on an image counter was developed over this processed image, which extracted particular color and update the array for it in the script; thereby making it easier to pop out a display window with total number of eggs detected.  
-![Rabbit Basket](https://github.com/sManohar201/fuzzy-eureka/photos/wiki/calibration.png)
+![Rabbit Basket](https://github.com/sManohar201/fuzzy-eureka/blob/master/photos/wiki/calibration.png)
 
 * The last main task of the project was to implement State Machines. State Machines are the framework for sequential execution of tasks based on time.
   - It becomes some efficient and easy to implement such a complex series of task one by one. Here we use `smach` library for implementing State Machines.
