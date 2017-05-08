@@ -1,9 +1,9 @@
 # EE5900   Introduction to Robotics
-## Final Project - Jackal Hunts Rabbits (Eater Egg themed)
+## Final Project - Jackal Hunts Rabbits (Easter Egg themed)
 ### Team members
 [Sabari Manohar](https://github.com/sManohar201)  
 [Haden Wasserbaech](https://github.com/spartanhaden)  
-[Deep Doshi](https://github.com/delvingdeep) 
+[Deep Doshi](https://github.com/delvingdeep) (Team Lead) 
 
 ## Project Summary
 This project is based on Easter Egg hunting theme which involves rabbit as the robot used by us is Clearpath Jackal robot.
